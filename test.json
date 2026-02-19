@@ -1,0 +1,89 @@
+{
+    "took": 2,
+    "timed_out": false,
+    "_shards": {
+        "total": 1,
+        "successful": 1,
+        "skipped": 0,
+        "failed": 0
+    },
+    "hits": {
+        "total": {
+            "value": 7,
+            "relation": "eq"
+        },
+        "max_score": 1.0,
+        "hits": [
+            {
+                "_index": "games",
+                "_id": "IkT7OZcBdY1frEdvDq4g",
+                "_score": 1.0,
+                "_source": {
+                    "title": "Celeste",
+                    "studio": "Matt Makes Games",
+                    "release_year": 2018
+                }
+            },
+            {
+                "_index": "games",
+                "_id": "JUT7OZcBdY1frEdvDq5Z",
+                "_score": 1.0,
+                "_source": {
+                    "title": "Hades",
+                    "studio": "Supergiant Games",
+                    "release_year": 2020
+                }
+            },
+            {
+                "_index": "games",
+                "_id": "JkT7OZcBdY1frEdvDq57",
+                "_score": 1.0,
+                "_source": {
+                    "title": "Dead Cells",
+                    "studio": "Motion Twin",
+                    "release_year": 2018
+                }
+            },
+            {
+                "_index": "games",
+                "_id": "KkT7OZcBdY1frEdvDq7Z",
+                "_score": 1.0,
+                "_source": {
+                    "title": "Slay the Spire",
+                    "studio": "MegaCrit",
+                    "release_year": 2019
+                }
+            },
+            {
+                "_index": "games",
+                "_id": "L0T7OZcBdY1frEdvD65H",
+                "_score": 1.0,
+                "_source": {
+                    "title": "A Short Hike",
+                    "studio": "Adam Robinson-Yu",
+                    "release_year": 2019
+                }
+            },
+            {
+                "_index": "games",
+                "_id": "MUT7OZcBdY1frEdvD65p",
+                "_score": 1.0,
+                "_source": {
+                    "title": "Spiritfarer",
+                    "studio": "Thunder Lotus Games",
+                    "release_year": 2020
+                }
+            },
+            {
+                "_index": "games",
+                "_id": "MkT7OZcBdY1frEdvD654",
+                "_score": 1.0,
+                "_source": {
+                    "title": "Gris",
+                    "studio": "Nomada Studio",
+                    "release_year": 2018
+                }
+            }
+        ]
+    }
+}
